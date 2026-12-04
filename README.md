@@ -52,8 +52,8 @@ Solutions organized by difficulty rating.
 | Difficulty | Solved |
 | --- | --- |
 | [400](./codechef/400) | 1 |
-| [500](./codechef/500) | 1 |
 | [1100](./codechef/1100) | 1 |
+| [1300](./codechef/1300) | 1 |
 | [1500](./codechef/1500) | 1 |
 | [Unrated](./codechef/Unrated) | 2 |
 
@@ -69,5 +69,5 @@ Solutions organized by difficulty level.
 | — | 0 |
 
 
-_Last updated: 2026-12-03_
+_Last updated: 2026-12-04_
 <!-- /cf-sync -->
