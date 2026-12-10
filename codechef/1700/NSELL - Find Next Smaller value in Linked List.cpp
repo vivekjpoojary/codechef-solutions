@@ -1,22 +1,21 @@
+struct Node* nextSmallerValue(struct Node* head) {
+    struct Node* stack[100005];
+    int top = -1;
 
-class Solution:
-    def next_smaller_value(self, head):
-        if head is None:
-            return None
-        nodes = []
-        curr = head
-        while curr:
-            nodes.append(curr)
-            curr = curr.next
-        n = len(nodes)
-        result = [-1] * n
-        stack = []
-        for i in range(n - 1, -1, -1):
-            while stack and stack[-1] >= nodes[i].val:
-                stack.pop()
-            result[i] = stack[-1] if stack else -1
-            stack.append(nodes[i].val)
-        for i in range(n):
-            nodes[i].val = result[i]
-        return head
+    struct Node* curr = head;
+    while (curr != NULL) {
+        while (top >= 0 && stack[top]->val > curr->val) {
+            stack[top]->val = curr->val;
+            top--;
+        }
+        stack[++top] = curr;
+        curr = curr->next;
+    }
 
+    while (top >= 0) {
+        stack[top]->val = -1;
+        top--;
+    }
+
+    return head;
+}
