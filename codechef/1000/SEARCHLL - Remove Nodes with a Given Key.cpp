@@ -19,5 +19,5 @@ struct Node* removeKey(struct Node* head, int key) {
             curr=curr->next;
         }
     }
-    return head;
+   return head;
 }
